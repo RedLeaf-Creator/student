@@ -9,9 +9,7 @@ comments: true
 
 Here are some places I have lived.
 
-<comment>
-Flags are made using Wikipedia images
-</comment>
+<!-- Flags are made using Wikipedia images -->
 
 <style>
     /* Style looks pretty compact, 
@@ -59,10 +57,7 @@ Flags are made using Wikipedia images
 
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
     var living_in_the_world = [
-        {"flag": "https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_California.svg", "greeting": "Hey", "description": "California - forever"},
-        {"flag": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Flag_of_Oregon.svg", "greeting": "Hi", "description": "Oregon - 9 years"},
-        {"flag": "https://upload.wikimedia.org/wikipedia/commons/b/be/Flag_of_England.svg", "greeting": "Alright mate", "description": "England - 2 years"},
-        {"flag": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Flag_of_Hawaii.svg", "greeting": "Aloha", "description": "Hawaii - 2 years"},
+        {"flag": "https://en.wikipedia.org/wiki/Flag_of_California#/media/File:Flag_of_California.svg", "greeting": "Hello", "description": "California - 17 years"},
     ];
 
     // 3a. Consider how to update style count for size of container
@@ -100,38 +95,24 @@ Flags are made using Wikipedia images
 
 Here is what I did at those places
 
-- 🏫 Lots of Elementary Schools in Tucson, LA, Honolulu, and Glendale (CA)
-- 🏫 Middle and High School in Glendale (CA), Hoover High graduated '77
-- 🎓 Glendale CA Community College, UCLA Extension, LA Wilshire Computer Tech School '77 to '79
-- ⛪ England, London Missionary for Church of Jesus Christ of Latter-day Saints '79 to '81
-- 💼 Culver City, Glendale CA founder at Ashton-Tate, original PC's dBase 2 and 3 '82 to '87
-- 🎓 Eugene Oregon Undergraduate CompSci Degree at University of Oregon (Go Ducks!) '89 to '91
-- 💼 Eugene Oregon, founder and owner @ Microniche `88, Point Control CAD CAM developer '91 to '96
-- 🏢 San Diego CA Qualcomm, Satellite Comm and 1st Mobile OS (BREW) '96 to '19
-- 👨‍🏫 San Diego CA Teacher of Computer Science @ Del Norte High School San Diego '19 to present
+- 🏫 Preschool/Elementary School in Turtleback and Chaparral Elementary School (CA)
+- 🏫 Middle and High School in Oak valley, Del Norte (CA), Gratitude in 2026
 
 ### Culture, Family, and Fun
 
-Everything for me, as for many others, revolves around family and faith.
+Everything for me is when I'm around my family.
 
-- My mother told me that I was Danish, English. and Irish, here is my researched [family tree]({{site.baseurl}}/images/about/familytree.png)
-- My family is pretty big as I have been married twice, my 1st wife passed away.  We have had 5 kids, 4 adopted by me, 1 biological.  Plus, there are three grandkids.  My name to my grandkids is Abuilito.
+- My mother told me that my family is from Spanish, France, Germany, Middle Eastern, English and Irish.
+- My family is pretty big (MY mother/Gerty, father/Louis, sister/Stephy, my boyfriend/Louie and my dog/Gabe)
 - The gallery of pics has some of my family, fun, culture and faith memories.
 
-<comment>
-Gallery of Pics, scroll to the right for more ...
-</comment>
+<!-- Gallery of Pics, scroll to the right for more ... -->
 <div class="image-gallery">
+  <a href="https://en.wikipedia.org/wiki/File:2ChocolateChipCookies.jpg" target="_blank">My favorite dessert: Cookies</a>
+  <a href="https://en.wikipedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg" target="_blank">My favorite food: Pasta</a>
+  <a href="https://en.wikipedia.org/wiki/File:A_Series_of_Unfortunate_Events_Logo.jpg" target="_blank">My favorite show: A Series Of Unfortunate Events</a>
+  <a href="https://upload.wikimedia.org/wikipedia/commons/5/55/Justin_Bieber_in_Rosemont%2C_Illinois_%282015%29_%28cropped%29.jpg" target="_blank">My favorite song: Baby by Justin Bieber (image)</a>
+  <a href="https://en.wikipedia.org/wiki/File:Art-portrait-collage_2.jpg" target="_blank">My favorite subject: Art</a>
   <img src="{{site.baseurl}}/images/about/missionary.jpg" alt="Image 1">
-  <img src="{{site.baseurl}}/images/about/john_tamara.jpg" alt="Image 2">
-  <img src="{{site.baseurl}}/images/about/tamara_fam.jpg" alt="Image 3">
-  <img src="{{site.baseurl}}/images/about/surf.jpg" alt="Image 4">
-  <img src="{{site.baseurl}}/images/about/john_lora.jpg" alt="Image 5">
-  <img src="{{site.baseurl}}/images/about/lora_fam.jpg" alt="Image 6">
-  <img src="{{site.baseurl}}/images/about/lora_fam2.jpg" alt="Image 7">
-  <img src="{{site.baseurl}}/images/about/pj_party.jpg" alt="Image 8">
-  <img src="{{site.baseurl}}/images/about/trent_family.png" alt="Image 9">
-  <img src="{{site.baseurl}}/images/about/claire.jpg" alt="Image 10">
-  <img src="{{site.baseurl}}/images/about/grandkids.jpg" alt="Image 11">
-  <img src="{{site.baseurl}}/images/about/farm.jpg" alt="Image 12">
+
 </div>
